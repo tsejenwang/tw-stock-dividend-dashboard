@@ -1,112 +1,13 @@
 {
-  "generated_at": "2026-11-26",
+  "generated_at": "2026-12-03",
   "upcoming": [
-    {
-      "code": "009817",
-      "name": "國泰日本不動產",
-      "market": "tse",
-      "ex_date": "2026-11-26",
-      "type": "息",
-      "cash_dividend": 0.33,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "6523",
-      "name": "達爾膚",
-      "market": "otc",
-      "ex_date": "2026-11-26",
-      "type": "除息",
-      "cash_dividend": 4.0,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "3706",
-      "name": "神達",
-      "market": "tse",
-      "ex_date": "2026-11-27",
-      "type": "權",
-      "cash_dividend": null,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "2543",
-      "name": "皇昌",
-      "market": "tse",
-      "ex_date": "2026-11-30",
-      "type": "息",
-      "cash_dividend": 0.5,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00939",
-      "name": "統一台灣高息動能",
-      "market": "tse",
-      "ex_date": "2026-12-01",
-      "type": "息",
-      "cash_dividend": null,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00984D",
-      "name": "主動聯博全球非投",
-      "market": "tse",
-      "ex_date": "2026-12-01",
-      "type": "息",
-      "cash_dividend": null,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00986B",
-      "name": "FT金融債10+",
-      "market": "otc",
-      "ex_date": "2026-12-01",
-      "type": "除息",
-      "cash_dividend": null,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "4735",
-      "name": "豪展",
-      "market": "otc",
-      "ex_date": "2026-12-01",
-      "type": "除息",
-      "cash_dividend": 0.5,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00406A",
-      "name": "主動中信台灣收益",
-      "market": "tse",
-      "ex_date": "2026-12-02",
-      "type": "息",
-      "cash_dividend": null,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00950B",
-      "name": "凱基A級公司債",
-      "market": "otc",
-      "ex_date": "2026-12-02",
-      "type": "除息",
-      "cash_dividend": null,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00966B",
-      "name": "統一ESG投等債15+",
-      "market": "otc",
-      "ex_date": "2026-12-02",
-      "type": "除息",
-      "cash_dividend": null,
-      "stock_dividend_ratio": null
-    },
     {
       "code": "00946",
       "name": "群益科技高息成長",
       "market": "tse",
       "ex_date": "2026-12-03",
       "type": "息",
-      "cash_dividend": null,
+      "cash_dividend": 0.058,
       "stock_dividend_ratio": null
     },
     {
@@ -115,7 +16,7 @@
       "market": "tse",
       "ex_date": "2026-12-03",
       "type": "息",
-      "cash_dividend": null,
+      "cash_dividend": 0.067,
       "stock_dividend_ratio": null
     },
     {
@@ -124,7 +25,7 @@
       "market": "tse",
       "ex_date": "2026-12-03",
       "type": "息",
-      "cash_dividend": null,
+      "cash_dividend": 0.053,
       "stock_dividend_ratio": null
     },
     {
@@ -151,7 +52,7 @@
       "market": "otc",
       "ex_date": "2026-12-03",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.048,
       "stock_dividend_ratio": null
     },
     {
@@ -160,7 +61,7 @@
       "market": "otc",
       "ex_date": "2026-12-03",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.063,
       "stock_dividend_ratio": null
     },
     {
@@ -169,7 +70,7 @@
       "market": "otc",
       "ex_date": "2026-12-03",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.081,
       "stock_dividend_ratio": null
     },
     {
@@ -272,12 +173,39 @@
       "stock_dividend_ratio": null
     },
     {
+      "code": "2330",
+      "name": "台積電",
+      "market": "tse",
+      "ex_date": "2026-12-10",
+      "type": "息",
+      "cash_dividend": 7.000001,
+      "stock_dividend_ratio": null
+    },
+    {
       "code": "6438",
       "name": "迅得",
       "market": "tse",
       "ex_date": "2026-12-10",
       "type": "息",
       "cash_dividend": 3.0,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "6657",
+      "name": "華安",
+      "market": "tse",
+      "ex_date": "2026-12-10",
+      "type": "權",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "6596",
+      "name": "寬宏藝術",
+      "market": "otc",
+      "ex_date": "2026-12-10",
+      "type": "除權",
+      "cash_dividend": null,
       "stock_dividend_ratio": null
     },
     {
@@ -299,6 +227,690 @@
       "stock_dividend_ratio": null
     },
     {
+      "code": "2236",
+      "name": "百達-KY",
+      "market": "tse",
+      "ex_date": "2026-12-11",
+      "type": "權息",
+      "cash_dividend": 0.386678,
+      "stock_dividend_ratio": 0.02416742
+    },
+    {
+      "code": "6994",
+      "name": "富威電力",
+      "market": "tse",
+      "ex_date": "2026-12-11",
+      "type": "息",
+      "cash_dividend": 0.6067,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "6725",
+      "name": "矽科宏晟",
+      "market": "otc",
+      "ex_date": "2026-12-11",
+      "type": "除權",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00401A",
+      "name": "主動摩根台灣鑫收",
+      "market": "tse",
+      "ex_date": "2026-12-14",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00936",
+      "name": "台新永續高息中小",
+      "market": "tse",
+      "ex_date": "2026-12-15",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00962",
+      "name": "台新AI優息動能",
+      "market": "tse",
+      "ex_date": "2026-12-15",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00942B",
+      "name": "台新美A公司債20+",
+      "market": "otc",
+      "ex_date": "2026-12-15",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00970B",
+      "name": "台新BBB投等債20+",
+      "market": "otc",
+      "ex_date": "2026-12-15",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00980B",
+      "name": "台新特選IG債10+",
+      "market": "otc",
+      "ex_date": "2026-12-15",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00989B",
+      "name": "台新美國非投等債",
+      "market": "otc",
+      "ex_date": "2026-12-15",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "8299",
+      "name": "群聯",
+      "market": "otc",
+      "ex_date": "2026-12-15",
+      "type": "除息",
+      "cash_dividend": 60.47193016,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00404A",
+      "name": "主動聯博動能50",
+      "market": "tse",
+      "ex_date": "2026-12-16",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00730",
+      "name": "富邦臺灣優質高息",
+      "market": "tse",
+      "ex_date": "2026-12-16",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00881",
+      "name": "國泰台灣科技龍頭",
+      "market": "tse",
+      "ex_date": "2026-12-16",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00896",
+      "name": "中信綠能及電動車",
+      "market": "tse",
+      "ex_date": "2026-12-16",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00900",
+      "name": "富邦特選高股息30",
+      "market": "tse",
+      "ex_date": "2026-12-16",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00915",
+      "name": "凱基優選高股息30",
+      "market": "tse",
+      "ex_date": "2026-12-16",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00919",
+      "name": "群益台灣精選高息",
+      "market": "tse",
+      "ex_date": "2026-12-16",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00921",
+      "name": "兆豐龍頭等權重",
+      "market": "tse",
+      "ex_date": "2026-12-16",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00926",
+      "name": "凱基全球菁英55",
+      "market": "tse",
+      "ex_date": "2026-12-16",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00934",
+      "name": "中信成長高股息",
+      "market": "tse",
+      "ex_date": "2026-12-16",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00943",
+      "name": "兆豐電子高息等權",
+      "market": "tse",
+      "ex_date": "2026-12-16",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00944",
+      "name": "野村趨勢動能高息",
+      "market": "tse",
+      "ex_date": "2026-12-16",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00945B",
+      "name": "凱基美國非投等債",
+      "market": "tse",
+      "ex_date": "2026-12-16",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00952",
+      "name": "凱基台灣AI50",
+      "market": "tse",
+      "ex_date": "2026-12-16",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00961",
+      "name": "FT臺灣永續高息",
+      "market": "tse",
+      "ex_date": "2026-12-16",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00963",
+      "name": "中信全球高股息",
+      "market": "tse",
+      "ex_date": "2026-12-16",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00964",
+      "name": "中信亞太高股息",
+      "market": "tse",
+      "ex_date": "2026-12-16",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00971",
+      "name": "野村美國研發龍頭",
+      "market": "tse",
+      "ex_date": "2026-12-16",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00972",
+      "name": "野村日本動能高息",
+      "market": "tse",
+      "ex_date": "2026-12-16",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "009802",
+      "name": "富邦旗艦50",
+      "market": "tse",
+      "ex_date": "2026-12-16",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "009803",
+      "name": "玉山市值動能50",
+      "market": "tse",
+      "ex_date": "2026-12-16",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "009809",
+      "name": "富邦淨零ESG50",
+      "market": "tse",
+      "ex_date": "2026-12-16",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00981A",
+      "name": "主動統一台股增長",
+      "market": "tse",
+      "ex_date": "2026-12-16",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00981T",
+      "name": "平衡凱基雙核收息",
+      "market": "tse",
+      "ex_date": "2026-12-16",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00982D",
+      "name": "主動富邦動態入息",
+      "market": "tse",
+      "ex_date": "2026-12-16",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00983D",
+      "name": "主動富邦複合收益",
+      "market": "tse",
+      "ex_date": "2026-12-16",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00991B",
+      "name": "貝萊德A級公司債",
+      "market": "tse",
+      "ex_date": "2026-12-16",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00999A",
+      "name": "主動野村臺灣高息",
+      "market": "tse",
+      "ex_date": "2026-12-16",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00687B",
+      "name": "國泰20年美債",
+      "market": "otc",
+      "ex_date": "2026-12-16",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00740B",
+      "name": "富邦全球投等債",
+      "market": "otc",
+      "ex_date": "2026-12-16",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00741B",
+      "name": "富邦全球非投等債",
+      "market": "otc",
+      "ex_date": "2026-12-16",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00764B",
+      "name": "群益25年美債",
+      "market": "otc",
+      "ex_date": "2026-12-16",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00772B",
+      "name": "中信高評級公司債",
+      "market": "otc",
+      "ex_date": "2026-12-16",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00773B",
+      "name": "中信優先金融債",
+      "market": "otc",
+      "ex_date": "2026-12-16",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00777B",
+      "name": "凱基AAA至A公司債",
+      "market": "otc",
+      "ex_date": "2026-12-16",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00778B",
+      "name": "凱基金融債20+",
+      "market": "otc",
+      "ex_date": "2026-12-16",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00779B",
+      "name": "凱基美債25+",
+      "market": "otc",
+      "ex_date": "2026-12-16",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00781B",
+      "name": "國泰A級科技債",
+      "market": "otc",
+      "ex_date": "2026-12-16",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00792B",
+      "name": "群益A級公司債",
+      "market": "otc",
+      "ex_date": "2026-12-16",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00840B",
+      "name": "凱基IG精選15+",
+      "market": "otc",
+      "ex_date": "2026-12-16",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00853B",
+      "name": "統一美債10年Aa-A",
+      "market": "otc",
+      "ex_date": "2026-12-16",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00859B",
+      "name": "群益0-1年美債",
+      "market": "otc",
+      "ex_date": "2026-12-16",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00862B",
+      "name": "中信投資級公司債",
+      "market": "otc",
+      "ex_date": "2026-12-16",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00863B",
+      "name": "中信全球電信債",
+      "market": "otc",
+      "ex_date": "2026-12-16",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00890B",
+      "name": "凱基ESG BBB債15+",
+      "market": "otc",
+      "ex_date": "2026-12-16",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00933B",
+      "name": "國泰10Y+金融債",
+      "market": "otc",
+      "ex_date": "2026-12-16",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00937B",
+      "name": "群益ESG投等債20+",
+      "market": "otc",
+      "ex_date": "2026-12-16",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00948B",
+      "name": "中信優息投資級債",
+      "market": "otc",
+      "ex_date": "2026-12-16",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00955",
+      "name": "中信日本商社",
+      "market": "otc",
+      "ex_date": "2026-12-16",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00957B",
+      "name": "兆豐US優選投等債",
+      "market": "otc",
+      "ex_date": "2026-12-16",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00980D",
+      "name": "主動聯博投等入息",
+      "market": "otc",
+      "ex_date": "2026-12-16",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00980T",
+      "name": "平衡凱基美國TOP",
+      "market": "otc",
+      "ex_date": "2026-12-16",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00981D",
+      "name": "主動中信非投等債",
+      "market": "otc",
+      "ex_date": "2026-12-16",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00982B",
+      "name": "FT投資級債20+",
+      "market": "otc",
+      "ex_date": "2026-12-16",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00985D",
+      "name": "主動貝萊德優投等",
+      "market": "otc",
+      "ex_date": "2026-12-16",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00988B",
+      "name": "玉山嚴選非投債",
+      "market": "otc",
+      "ex_date": "2026-12-16",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00992B",
+      "name": "街口優息非投債",
+      "market": "otc",
+      "ex_date": "2026-12-16",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "01010T",
+      "name": "京城樂富R1",
+      "market": "tse",
+      "ex_date": "2026-12-17",
+      "type": "息",
+      "cash_dividend": 0.090146,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "8070",
+      "name": "長華*",
+      "market": "tse",
+      "ex_date": "2026-12-17",
+      "type": "息",
+      "cash_dividend": 0.8,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00986D",
+      "name": "主動復華金融債息",
+      "market": "otc",
+      "ex_date": "2026-12-17",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00998A",
+      "name": "主動復華金融股息",
+      "market": "otc",
+      "ex_date": "2026-12-17",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "6548",
+      "name": "長科*",
+      "market": "otc",
+      "ex_date": "2026-12-17",
+      "type": "除息",
+      "cash_dividend": 0.45,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00728",
+      "name": "第一金工業30",
+      "market": "tse",
+      "ex_date": "2026-12-18",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00918",
+      "name": "大華優利高填息30",
+      "market": "tse",
+      "ex_date": "2026-12-18",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00981B",
+      "name": "第一金優選非投債",
+      "market": "otc",
+      "ex_date": "2026-12-18",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
       "code": "5278",
       "name": "尚凡*",
       "market": "otc",
@@ -308,12 +920,120 @@
       "stock_dividend_ratio": null
     },
     {
+      "code": "00713",
+      "name": "元大台灣高息低波",
+      "market": "tse",
+      "ex_date": "2026-12-21",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
       "code": "1817",
       "name": "凱撒衛",
       "market": "tse",
       "ex_date": "2026-12-21",
       "type": "息",
       "cash_dividend": 1.8,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00697B",
+      "name": "元大美債7-10",
+      "market": "otc",
+      "ex_date": "2026-12-21",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00751B",
+      "name": "元大AAA至A公司債",
+      "market": "otc",
+      "ex_date": "2026-12-21",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00787B",
+      "name": "元大10年IG醫療債",
+      "market": "otc",
+      "ex_date": "2026-12-21",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00967B",
+      "name": "元大優息美債",
+      "market": "otc",
+      "ex_date": "2026-12-21",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00968B",
+      "name": "元大優息投等債",
+      "market": "otc",
+      "ex_date": "2026-12-21",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00907",
+      "name": "永豐優息存股",
+      "market": "tse",
+      "ex_date": "2026-12-23",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00836B",
+      "name": "永豐10年A公司債",
+      "market": "otc",
+      "ex_date": "2026-12-23",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00856B",
+      "name": "永豐1-3年美公債",
+      "market": "otc",
+      "ex_date": "2026-12-23",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00857B",
+      "name": "永豐20年美公債",
+      "market": "otc",
+      "ex_date": "2026-12-23",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00958B",
+      "name": "永豐ESG銀行債15+",
+      "market": "otc",
+      "ex_date": "2026-12-23",
+      "type": "除息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00990B",
+      "name": "國泰收益非投等債",
+      "market": "otc",
+      "ex_date": "2026-12-23",
+      "type": "除息",
+      "cash_dividend": null,
       "stock_dividend_ratio": null
     },
     {
@@ -346,30 +1066,75 @@
   ],
   "recent": [
     {
-      "code": "00901",
-      "name": "永豐智能車供應鏈",
+      "code": "00406A",
+      "name": "主動中信台灣收益",
       "market": "tse",
-      "ex_date": "2026-11-24",
+      "ex_date": "2026-12-02",
       "type": "息",
-      "cash_dividend": 7.0,
+      "cash_dividend": 0.138,
       "stock_dividend_ratio": null
     },
     {
-      "code": "00930",
-      "name": "永豐ESG低碳高息",
-      "market": "tse",
-      "ex_date": "2026-11-24",
-      "type": "息",
-      "cash_dividend": 0.75,
+      "code": "00950B",
+      "name": "凱基A級公司債",
+      "market": "otc",
+      "ex_date": "2026-12-02",
+      "type": "除息",
+      "cash_dividend": 0.063,
       "stock_dividend_ratio": null
     },
     {
-      "code": "6655",
-      "name": "科定",
+      "code": "00966B",
+      "name": "統一ESG投等債15+",
+      "market": "otc",
+      "ex_date": "2026-12-02",
+      "type": "除息",
+      "cash_dividend": 0.068,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00939",
+      "name": "統一台灣高息動能",
       "market": "tse",
-      "ex_date": "2026-11-24",
+      "ex_date": "2026-12-01",
       "type": "息",
-      "cash_dividend": 2.6,
+      "cash_dividend": 0.15,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00984D",
+      "name": "主動聯博全球非投",
+      "market": "tse",
+      "ex_date": "2026-12-01",
+      "type": "息",
+      "cash_dividend": 0.085,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00986B",
+      "name": "FT金融債10+",
+      "market": "otc",
+      "ex_date": "2026-12-01",
+      "type": "除息",
+      "cash_dividend": 0.02,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "4735",
+      "name": "豪展",
+      "market": "otc",
+      "ex_date": "2026-12-01",
+      "type": "除息",
+      "cash_dividend": 0.5,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "6523",
+      "name": "達爾膚",
+      "market": "otc",
+      "ex_date": "2026-11-26",
+      "type": "除息",
+      "cash_dividend": 4.0,
       "stock_dividend_ratio": null
     },
     {
@@ -388,366 +1153,6 @@
       "ex_date": "2026-11-24",
       "type": "除息",
       "cash_dividend": 0.077,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "006201",
-      "name": "元大富櫃50",
-      "market": "otc",
-      "ex_date": "2026-11-20",
-      "type": "除息",
-      "cash_dividend": 0.9,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00679B",
-      "name": "元大美債20年",
-      "market": "otc",
-      "ex_date": "2026-11-20",
-      "type": "除息",
-      "cash_dividend": 0.28,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00786B",
-      "name": "元大10年IG銀行債",
-      "market": "otc",
-      "ex_date": "2026-11-20",
-      "type": "除息",
-      "cash_dividend": 0.38,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00967B",
-      "name": "元大優息美債",
-      "market": "otc",
-      "ex_date": "2026-11-20",
-      "type": "除息",
-      "cash_dividend": 0.033,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00968B",
-      "name": "元大優息投等債",
-      "market": "otc",
-      "ex_date": "2026-11-20",
-      "type": "除息",
-      "cash_dividend": 0.043,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00981B",
-      "name": "第一金優選非投債",
-      "market": "otc",
-      "ex_date": "2026-11-20",
-      "type": "除息",
-      "cash_dividend": 0.064,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00758B",
-      "name": "復華能源債",
-      "market": "otc",
-      "ex_date": "2026-11-18",
-      "type": "除息",
-      "cash_dividend": 0.62,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00759B",
-      "name": "復華製藥債",
-      "market": "otc",
-      "ex_date": "2026-11-18",
-      "type": "除息",
-      "cash_dividend": 0.65,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00760B",
-      "name": "復華新興企業債",
-      "market": "otc",
-      "ex_date": "2026-11-18",
-      "type": "除息",
-      "cash_dividend": 0.71,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00768B",
-      "name": "復華20年美債",
-      "market": "otc",
-      "ex_date": "2026-11-18",
-      "type": "除息",
-      "cash_dividend": 0.85,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00985D",
-      "name": "主動貝萊德優投等",
-      "market": "otc",
-      "ex_date": "2026-11-18",
-      "type": "除息",
-      "cash_dividend": 0.061,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00986D",
-      "name": "主動復華金融債息",
-      "market": "otc",
-      "ex_date": "2026-11-18",
-      "type": "除息",
-      "cash_dividend": 0.09,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00740B",
-      "name": "富邦全球投等債",
-      "market": "otc",
-      "ex_date": "2026-11-17",
-      "type": "除息",
-      "cash_dividend": 0.185,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00741B",
-      "name": "富邦全球非投等債",
-      "market": "otc",
-      "ex_date": "2026-11-17",
-      "type": "除息",
-      "cash_dividend": 0.199,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00754B",
-      "name": "群益AAA-AA公司債",
-      "market": "otc",
-      "ex_date": "2026-11-17",
-      "type": "除息",
-      "cash_dividend": 0.475,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00755B",
-      "name": "群益投資級公用債",
-      "market": "otc",
-      "ex_date": "2026-11-17",
-      "type": "除息",
-      "cash_dividend": 0.45,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00756B",
-      "name": "群益投等新興公債",
-      "market": "otc",
-      "ex_date": "2026-11-17",
-      "type": "除息",
-      "cash_dividend": 0.514,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00761B",
-      "name": "國泰A級公司債",
-      "market": "otc",
-      "ex_date": "2026-11-17",
-      "type": "除息",
-      "cash_dividend": 0.47,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00772B",
-      "name": "中信高評級公司債",
-      "market": "otc",
-      "ex_date": "2026-11-17",
-      "type": "除息",
-      "cash_dividend": 0.14,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00773B",
-      "name": "中信優先金融債",
-      "market": "otc",
-      "ex_date": "2026-11-17",
-      "type": "除息",
-      "cash_dividend": 0.145,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00777B",
-      "name": "凱基AAA至A公司債",
-      "market": "otc",
-      "ex_date": "2026-11-17",
-      "type": "除息",
-      "cash_dividend": 0.14,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00778B",
-      "name": "凱基金融債20+",
-      "market": "otc",
-      "ex_date": "2026-11-17",
-      "type": "除息",
-      "cash_dividend": 0.145,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00780B",
-      "name": "國泰A級金融債",
-      "market": "otc",
-      "ex_date": "2026-11-17",
-      "type": "除息",
-      "cash_dividend": 0.5,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00795B",
-      "name": "中信美國公債20年",
-      "market": "otc",
-      "ex_date": "2026-11-17",
-      "type": "除息",
-      "cash_dividend": 0.315,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00799B",
-      "name": "國泰A級醫療債",
-      "market": "otc",
-      "ex_date": "2026-11-17",
-      "type": "除息",
-      "cash_dividend": 0.4,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00840B",
-      "name": "凱基IG精選15+",
-      "market": "otc",
-      "ex_date": "2026-11-17",
-      "type": "除息",
-      "cash_dividend": 0.125,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00841B",
-      "name": "凱基AAA-AA公司債",
-      "market": "otc",
-      "ex_date": "2026-11-17",
-      "type": "除息",
-      "cash_dividend": 0.35,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00845B",
-      "name": "富邦新興投等債",
-      "market": "otc",
-      "ex_date": "2026-11-17",
-      "type": "除息",
-      "cash_dividend": 0.417,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00846B",
-      "name": "富邦歐洲銀行債",
-      "market": "otc",
-      "ex_date": "2026-11-17",
-      "type": "除息",
-      "cash_dividend": 0.465,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00860B",
-      "name": "群益1-5Y投資級債",
-      "market": "otc",
-      "ex_date": "2026-11-17",
-      "type": "除息",
-      "cash_dividend": 0.42,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00864B",
-      "name": "中信美國公債0-1",
-      "market": "otc",
-      "ex_date": "2026-11-17",
-      "type": "除息",
-      "cash_dividend": 0.56,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00890B",
-      "name": "凱基ESG BBB債15+",
-      "market": "otc",
-      "ex_date": "2026-11-17",
-      "type": "除息",
-      "cash_dividend": 0.15,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00933B",
-      "name": "國泰10Y+金融債",
-      "market": "otc",
-      "ex_date": "2026-11-17",
-      "type": "除息",
-      "cash_dividend": 0.073,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00937B",
-      "name": "群益ESG投等債20+",
-      "market": "otc",
-      "ex_date": "2026-11-17",
-      "type": "除息",
-      "cash_dividend": 0.072,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00948B",
-      "name": "中信優息投資級債",
-      "market": "otc",
-      "ex_date": "2026-11-17",
-      "type": "除息",
-      "cash_dividend": 0.045,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00957B",
-      "name": "兆豐US優選投等債",
-      "market": "otc",
-      "ex_date": "2026-11-17",
-      "type": "除息",
-      "cash_dividend": 0.065,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00980D",
-      "name": "主動聯博投等入息",
-      "market": "otc",
-      "ex_date": "2026-11-17",
-      "type": "除息",
-      "cash_dividend": 0.114,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00981D",
-      "name": "主動中信非投等債",
-      "market": "otc",
-      "ex_date": "2026-11-17",
-      "type": "除息",
-      "cash_dividend": 0.07,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00982B",
-      "name": "FT投資級債20+",
-      "market": "otc",
-      "ex_date": "2026-11-17",
-      "type": "除息",
-      "cash_dividend": 0.045,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00987B",
-      "name": "野村10+澳洲公債",
-      "market": "otc",
-      "ex_date": "2026-11-17",
-      "type": "除息",
-      "cash_dividend": 0.202,
       "stock_dividend_ratio": null
     }
   ]
