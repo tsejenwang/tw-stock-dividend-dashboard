@@ -1,42 +1,6 @@
 {
-  "generated_at": "2026-12-04",
+  "generated_at": "2026-12-07",
   "upcoming": [
-    {
-      "code": "2345",
-      "name": "智邦",
-      "market": "tse",
-      "ex_date": "2026-12-04",
-      "type": "權",
-      "cash_dividend": null,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "3701",
-      "name": "大眾控",
-      "market": "tse",
-      "ex_date": "2026-12-04",
-      "type": "息",
-      "cash_dividend": 0.199892,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "7780",
-      "name": "大研生醫*",
-      "market": "tse",
-      "ex_date": "2026-12-04",
-      "type": "息",
-      "cash_dividend": 0.141372,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "4749",
-      "name": "新應材",
-      "market": "otc",
-      "ex_date": "2026-12-04",
-      "type": "除息",
-      "cash_dividend": 4.5,
-      "stock_dividend_ratio": null
-    },
     {
       "code": "2646",
       "name": "星宇航空",
@@ -1048,6 +1012,42 @@
   ],
   "recent": [
     {
+      "code": "2345",
+      "name": "智邦",
+      "market": "tse",
+      "ex_date": "2026-12-04",
+      "type": "權",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "3701",
+      "name": "大眾控",
+      "market": "tse",
+      "ex_date": "2026-12-04",
+      "type": "息",
+      "cash_dividend": 0.199892,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "7780",
+      "name": "大研生醫*",
+      "market": "tse",
+      "ex_date": "2026-12-04",
+      "type": "息",
+      "cash_dividend": 0.141372,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "4749",
+      "name": "新應材",
+      "market": "otc",
+      "ex_date": "2026-12-04",
+      "type": "除息",
+      "cash_dividend": 4.5,
+      "stock_dividend_ratio": null
+    },
+    {
       "code": "00946",
       "name": "群益科技高息成長",
       "market": "tse",
@@ -1171,15 +1171,6 @@
       "ex_date": "2026-12-01",
       "type": "除息",
       "cash_dividend": 0.5,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "6523",
-      "name": "達爾膚",
-      "market": "otc",
-      "ex_date": "2026-11-26",
-      "type": "除息",
-      "cash_dividend": 4.0,
       "stock_dividend_ratio": null
     }
   ]
