@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09",
+  "generated_at": "2026-12-10",
   "upcoming": [
     {
       "code": "00940",
@@ -97,7 +97,7 @@
       "market": "tse",
       "ex_date": "2026-12-14",
       "type": "息",
-      "cash_dividend": null,
+      "cash_dividend": 0.133,
       "stock_dividend_ratio": null
     },
     {
@@ -232,7 +232,7 @@
       "market": "tse",
       "ex_date": "2026-12-16",
       "type": "息",
-      "cash_dividend": null,
+      "cash_dividend": 0.8,
       "stock_dividend_ratio": null
     },
     {
@@ -259,7 +259,7 @@
       "market": "tse",
       "ex_date": "2026-12-16",
       "type": "息",
-      "cash_dividend": null,
+      "cash_dividend": 0.22,
       "stock_dividend_ratio": null
     },
     {
@@ -610,7 +610,7 @@
       "market": "otc",
       "ex_date": "2026-12-16",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.066,
       "stock_dividend_ratio": null
     },
     {
@@ -920,6 +920,33 @@
       "stock_dividend_ratio": null
     },
     {
+      "code": "2474",
+      "name": "可成",
+      "market": "tse",
+      "ex_date": "2026-12-23",
+      "type": "息",
+      "cash_dividend": 3.321435,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "2753",
+      "name": "八方雲集",
+      "market": "tse",
+      "ex_date": "2026-12-23",
+      "type": "息",
+      "cash_dividend": 4.95238,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "5434",
+      "name": "崇越",
+      "market": "tse",
+      "ex_date": "2026-12-23",
+      "type": "權",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
       "code": "00836B",
       "name": "永豐10年A公司債",
       "market": "otc",
@@ -1001,6 +1028,15 @@
       "stock_dividend_ratio": null
     },
     {
+      "code": "7631",
+      "name": "聚賢研發-創",
+      "market": "tse",
+      "ex_date": "2026-12-30",
+      "type": "息",
+      "cash_dividend": 1.986552,
+      "stock_dividend_ratio": null
+    },
+    {
       "code": "5483",
       "name": "中美晶",
       "market": "otc",
@@ -1011,51 +1047,6 @@
     }
   ],
   "recent": [
-    {
-      "code": "00400A",
-      "name": "主動國泰動能高息",
-      "market": "tse",
-      "ex_date": "2026-12-08",
-      "type": "息",
-      "cash_dividend": 0.06,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "4414",
-      "name": "如興",
-      "market": "tse",
-      "ex_date": "2026-12-08",
-      "type": "息",
-      "cash_dividend": 0.00915,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "4912",
-      "name": "聯德控股-KY",
-      "market": "tse",
-      "ex_date": "2026-12-08",
-      "type": "息",
-      "cash_dividend": 1.0,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "6277",
-      "name": "宏正",
-      "market": "tse",
-      "ex_date": "2026-12-08",
-      "type": "息",
-      "cash_dividend": 2.3,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "2646",
-      "name": "星宇航空",
-      "market": "tse",
-      "ex_date": "2026-12-07",
-      "type": "權",
-      "cash_dividend": null,
-      "stock_dividend_ratio": null
-    },
     {
       "code": "4749",
       "name": "新應材",
