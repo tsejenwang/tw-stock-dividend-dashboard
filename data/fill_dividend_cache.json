@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-15",
   "stocks": {
     "1432": {
       "name": "大魯閣",
-      "computed_at": "2026-12-10",
+      "computed_at": "2026-12-15",
       "events": [
         {
           "exDate": "2026-06-23",
@@ -25,7 +25,7 @@
     },
     "1436": {
       "name": "華友聯",
-      "computed_at": "2026-12-10",
+      "computed_at": "2026-12-15",
       "events": [
         {
           "exDate": "2026-07-23",
@@ -355,6 +355,48 @@
           "exDate": "2022-04-14",
           "preClose": 20.05,
           "type": "息",
+          "status": "no_data"
+        }
+      ]
+    },
+    "2540": {
+      "name": "愛山林",
+      "computed_at": "2026-09-04",
+      "events": [
+        {
+          "exDate": "2026-08-10",
+          "preClose": 54.9,
+          "type": "息",
+          "status": "no_data"
+        },
+        {
+          "exDate": "2025-09-30",
+          "preClose": 79.5,
+          "type": "權息",
+          "status": "no_data"
+        },
+        {
+          "exDate": "2024-09-12",
+          "preClose": 192.0,
+          "type": "權息",
+          "status": "no_data"
+        },
+        {
+          "exDate": "2023-09-13",
+          "preClose": 98.0,
+          "type": "權息",
+          "status": "no_data"
+        },
+        {
+          "exDate": "2022-09-19",
+          "preClose": 150.0,
+          "type": "權息",
+          "status": "no_data"
+        },
+        {
+          "exDate": "2021-10-26",
+          "preClose": 90.0,
+          "type": "權息",
           "status": "no_data"
         }
       ]
@@ -1285,7 +1327,7 @@
     },
     "5522": {
       "name": "遠雄",
-      "computed_at": "2026-12-10",
+      "computed_at": "2026-12-15",
       "events": [
         {
           "exDate": "2026-10-29",
@@ -1299,189 +1341,121 @@
           "exDate": "2026-06-25",
           "preClose": 71.5,
           "type": "息",
-          "status": "not_filled_yet",
-          "fillDays": null,
-          "maintainDays": null
+          "status": "no_data"
         },
         {
           "exDate": "2025-06-26",
           "preClose": 64.8,
           "type": "息",
-          "status": "filled",
-          "fillDate": "2025-06-26",
-          "fillDays": 0,
-          "maintainDays": 2,
-          "maintainCapped": false
+          "status": "no_data"
         },
         {
           "exDate": "2024-10-31",
           "preClose": 67.5,
           "type": "息",
-          "status": "filled",
-          "fillDate": "2024-11-01",
-          "fillDays": 1,
-          "maintainDays": 1,
-          "maintainCapped": false
+          "status": "no_data"
         },
         {
           "exDate": "2024-06-18",
           "preClose": 87.2,
           "type": "息",
-          "status": "filled",
-          "fillDate": "2024-06-20",
-          "fillDays": 2,
-          "maintainDays": 1,
-          "maintainCapped": false
+          "status": "no_data"
         },
         {
           "exDate": "2023-10-31",
           "preClose": 60.6,
           "type": "息",
-          "status": "filled",
-          "fillDate": "2024-04-19",
-          "fillDays": 171,
-          "maintainDays": 174,
-          "maintainCapped": false
+          "status": "no_data"
         },
         {
           "exDate": "2023-06-15",
           "preClose": 62.9,
           "type": "息",
-          "status": "filled",
-          "fillDate": "2024-04-23",
-          "fillDays": 313,
-          "maintainDays": 90,
-          "maintainCapped": false
+          "status": "no_data"
         },
         {
           "exDate": "2022-10-18",
           "preClose": 55.2,
           "type": "息",
-          "status": "filled",
-          "fillDate": "2022-10-19",
-          "fillDays": 1,
-          "maintainDays": 1,
-          "maintainCapped": false
+          "status": "no_data"
         },
         {
           "exDate": "2022-06-16",
           "preClose": 66.1,
           "type": "息",
-          "status": "not_filled_overdue",
-          "fillDays": null,
-          "maintainDays": null
+          "status": "no_data"
         },
         {
           "exDate": "2021-10-14",
           "preClose": 62.8,
           "type": "息",
-          "status": "filled",
-          "fillDate": "2021-10-21",
-          "fillDays": 7,
-          "maintainDays": 40,
-          "maintainCapped": false
+          "status": "no_data"
         },
         {
           "exDate": "2021-06-17",
           "preClose": 57.7,
           "type": "息",
-          "status": "filled",
-          "fillDate": "2021-08-17",
-          "fillDays": 61,
-          "maintainDays": 1,
-          "maintainCapped": false
+          "status": "no_data"
         },
         {
           "exDate": "2020-10-21",
           "preClose": 46.35,
           "type": "息",
-          "status": "filled",
-          "fillDate": "2020-11-11",
-          "fillDays": 21,
-          "maintainDays": 246,
-          "maintainCapped": true
+          "status": "no_data"
         },
         {
           "exDate": "2020-07-23",
           "preClose": 48.95,
           "type": "息",
-          "status": "filled",
-          "fillDate": "2020-11-25",
-          "fillDays": 125,
-          "maintainDays": 207,
-          "maintainCapped": false
+          "status": "no_data"
         },
         {
           "exDate": "2019-07-16",
           "preClose": 41.0,
           "type": "息",
-          "status": "filled",
-          "fillDate": "2019-12-19",
-          "fillDays": 156,
-          "maintainDays": 1,
-          "maintainCapped": false
+          "status": "no_data"
         },
         {
           "exDate": "2018-07-24",
           "preClose": 32.95,
           "type": "息",
-          "status": "filled",
-          "fillDate": "2018-10-01",
-          "fillDays": 69,
-          "maintainDays": 15,
-          "maintainCapped": false
+          "status": "no_data"
         },
         {
           "exDate": "2017-07-27",
           "preClose": 41.6,
           "type": "息",
-          "status": "not_filled_overdue",
-          "fillDays": null,
-          "maintainDays": null
+          "status": "no_data"
         },
         {
           "exDate": "2016-07-29",
           "preClose": 37.75,
           "type": "息",
-          "status": "filled",
-          "fillDate": "2016-09-08",
-          "fillDays": 41,
-          "maintainDays": 2,
-          "maintainCapped": false
+          "status": "no_data"
         }
       ]
     },
     "6165": {
       "name": "浪凡",
-      "computed_at": "2026-12-10",
+      "computed_at": "2026-12-15",
       "events": [
         {
           "exDate": "2026-11-02",
           "preClose": 47.9,
           "type": "息",
-          "status": "not_filled_yet",
-          "fillDays": null,
-          "maintainDays": null
+          "status": "no_data"
         },
         {
           "exDate": "2025-07-25",
           "preClose": 52.6,
           "type": "息",
-          "status": "filled",
-          "fillDate": "2025-08-01",
-          "fillDays": 7,
-          "maintainDays": 1,
-          "maintainCapped": false
+          "status": "no_data"
         },
         {
           "exDate": "2024-06-25",
           "preClose": 40.45,
           "type": "息",
-          "status": "filled",
-          "fillDate": "2024-10-18",
-          "fillDays": 115,
-          "maintainDays": 111,
-          "maintainCapped": false
+          "status": "no_data"
         }
       ]
     },
@@ -1553,93 +1527,61 @@
     },
     "6591": {
       "name": "動力-KY",
-      "computed_at": "2026-12-10",
+      "computed_at": "2026-12-15",
       "events": [
         {
           "exDate": "2026-07-07",
           "preClose": 55.8,
           "type": "息",
-          "status": "not_filled_yet",
-          "fillDays": null,
-          "maintainDays": null
+          "status": "no_data"
         },
         {
           "exDate": "2025-07-30",
           "preClose": 67.1,
           "type": "息",
-          "status": "filled",
-          "fillDate": "2025-08-05",
-          "fillDays": 6,
-          "maintainDays": 122,
-          "maintainCapped": false
+          "status": "no_data"
         },
         {
           "exDate": "2024-07-05",
           "preClose": 62.0,
           "type": "息",
-          "status": "filled",
-          "fillDate": "2025-05-14",
-          "fillDays": 313,
-          "maintainDays": 98,
-          "maintainCapped": false
+          "status": "no_data"
         },
         {
           "exDate": "2023-07-03",
           "preClose": 54.0,
           "type": "息",
-          "status": "filled",
-          "fillDate": "2023-07-21",
-          "fillDays": 18,
-          "maintainDays": 4,
-          "maintainCapped": false
+          "status": "no_data"
         },
         {
           "exDate": "2022-06-28",
           "preClose": 58.8,
           "type": "息",
-          "status": "not_filled_overdue",
-          "fillDays": null,
-          "maintainDays": null
+          "status": "no_data"
         },
         {
           "exDate": "2021-07-19",
           "preClose": 63.8,
           "type": "息",
-          "status": "filled",
-          "fillDate": "2022-04-20",
-          "fillDays": 275,
-          "maintainDays": 3,
-          "maintainCapped": false
+          "status": "no_data"
         },
         {
           "exDate": "2020-07-17",
           "preClose": 67.8,
           "type": "息",
-          "status": "filled",
-          "fillDate": "2020-08-24",
-          "fillDays": 38,
-          "maintainDays": 6,
-          "maintainCapped": false
+          "status": "no_data"
         },
         {
           "exDate": "2019-07-09",
           "preClose": 43.05,
           "type": "息",
-          "status": "filled",
-          "fillDate": "2019-07-23",
-          "fillDays": 14,
-          "maintainDays": 8,
-          "maintainCapped": false
+          "status": "no_data"
         },
         {
           "exDate": "2018-07-11",
           "preClose": 71.5,
           "type": "息",
-          "status": "filled",
-          "fillDate": "2018-07-11",
-          "fillDays": 0,
-          "maintainDays": 1,
-          "maintainCapped": false
+          "status": "no_data"
         }
       ]
     },
@@ -1757,48 +1699,6 @@
           "exDate": "2016-09-05",
           "preClose": 19.9,
           "type": "息",
-          "status": "no_data"
-        }
-      ]
-    },
-    "2540": {
-      "name": "愛山林",
-      "computed_at": "2026-09-04",
-      "events": [
-        {
-          "exDate": "2026-08-10",
-          "preClose": 54.9,
-          "type": "息",
-          "status": "no_data"
-        },
-        {
-          "exDate": "2025-09-30",
-          "preClose": 79.5,
-          "type": "權息",
-          "status": "no_data"
-        },
-        {
-          "exDate": "2024-09-12",
-          "preClose": 192.0,
-          "type": "權息",
-          "status": "no_data"
-        },
-        {
-          "exDate": "2023-09-13",
-          "preClose": 98.0,
-          "type": "權息",
-          "status": "no_data"
-        },
-        {
-          "exDate": "2022-09-19",
-          "preClose": 150.0,
-          "type": "權息",
-          "status": "no_data"
-        },
-        {
-          "exDate": "2021-10-26",
-          "preClose": 90.0,
-          "type": "權息",
           "status": "no_data"
         }
       ]
