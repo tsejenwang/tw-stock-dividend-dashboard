@@ -1,69 +1,6 @@
 {
-  "generated_at": "2026-12-15",
+  "generated_at": "2026-12-16",
   "upcoming": [
-    {
-      "code": "00936",
-      "name": "台新永續高息中小",
-      "market": "tse",
-      "ex_date": "2026-12-15",
-      "type": "息",
-      "cash_dividend": 0.12,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00962",
-      "name": "台新AI優息動能",
-      "market": "tse",
-      "ex_date": "2026-12-15",
-      "type": "息",
-      "cash_dividend": 0.02,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00942B",
-      "name": "台新美A公司債20+",
-      "market": "otc",
-      "ex_date": "2026-12-15",
-      "type": "除息",
-      "cash_dividend": 0.062,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00970B",
-      "name": "台新BBB投等債20+",
-      "market": "otc",
-      "ex_date": "2026-12-15",
-      "type": "除息",
-      "cash_dividend": 0.05,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00980B",
-      "name": "台新特選IG債10+",
-      "market": "otc",
-      "ex_date": "2026-12-15",
-      "type": "除息",
-      "cash_dividend": 0.047,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00989B",
-      "name": "台新美國非投等債",
-      "market": "otc",
-      "ex_date": "2026-12-15",
-      "type": "除息",
-      "cash_dividend": 0.066,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "8299",
-      "name": "群聯",
-      "market": "otc",
-      "ex_date": "2026-12-15",
-      "type": "除息",
-      "cash_dividend": 60.47193016,
-      "stock_dividend_ratio": null
-    },
     {
       "code": "00404A",
       "name": "主動聯博動能50",
@@ -322,7 +259,7 @@
       "market": "otc",
       "ex_date": "2026-12-16",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.331,
       "stock_dividend_ratio": null
     },
     {
@@ -331,7 +268,7 @@
       "market": "otc",
       "ex_date": "2026-12-16",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.185,
       "stock_dividend_ratio": null
     },
     {
@@ -340,7 +277,7 @@
       "market": "otc",
       "ex_date": "2026-12-16",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.199,
       "stock_dividend_ratio": null
     },
     {
@@ -349,7 +286,7 @@
       "market": "otc",
       "ex_date": "2026-12-16",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.347,
       "stock_dividend_ratio": null
     },
     {
@@ -358,7 +295,7 @@
       "market": "otc",
       "ex_date": "2026-12-16",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.14,
       "stock_dividend_ratio": null
     },
     {
@@ -367,7 +304,7 @@
       "market": "otc",
       "ex_date": "2026-12-16",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.145,
       "stock_dividend_ratio": null
     },
     {
@@ -376,7 +313,7 @@
       "market": "otc",
       "ex_date": "2026-12-16",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.14,
       "stock_dividend_ratio": null
     },
     {
@@ -385,7 +322,7 @@
       "market": "otc",
       "ex_date": "2026-12-16",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.145,
       "stock_dividend_ratio": null
     },
     {
@@ -394,7 +331,7 @@
       "market": "otc",
       "ex_date": "2026-12-16",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.34,
       "stock_dividend_ratio": null
     },
     {
@@ -403,7 +340,7 @@
       "market": "otc",
       "ex_date": "2026-12-16",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.55,
       "stock_dividend_ratio": null
     },
     {
@@ -412,7 +349,7 @@
       "market": "otc",
       "ex_date": "2026-12-16",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.461,
       "stock_dividend_ratio": null
     },
     {
@@ -421,7 +358,7 @@
       "market": "otc",
       "ex_date": "2026-12-16",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.13,
       "stock_dividend_ratio": null
     },
     {
@@ -430,7 +367,7 @@
       "market": "otc",
       "ex_date": "2026-12-16",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.347,
       "stock_dividend_ratio": null
     },
     {
@@ -439,7 +376,7 @@
       "market": "otc",
       "ex_date": "2026-12-16",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.53,
       "stock_dividend_ratio": null
     },
     {
@@ -448,7 +385,7 @@
       "market": "otc",
       "ex_date": "2026-12-16",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.42,
       "stock_dividend_ratio": null
     },
     {
@@ -457,7 +394,7 @@
       "market": "otc",
       "ex_date": "2026-12-16",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.42,
       "stock_dividend_ratio": null
     },
     {
@@ -466,7 +403,7 @@
       "market": "otc",
       "ex_date": "2026-12-16",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.15,
       "stock_dividend_ratio": null
     },
     {
@@ -475,7 +412,7 @@
       "market": "otc",
       "ex_date": "2026-12-16",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.073,
       "stock_dividend_ratio": null
     },
     {
@@ -484,7 +421,7 @@
       "market": "otc",
       "ex_date": "2026-12-16",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.072,
       "stock_dividend_ratio": null
     },
     {
@@ -493,7 +430,7 @@
       "market": "otc",
       "ex_date": "2026-12-16",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.045,
       "stock_dividend_ratio": null
     },
     {
@@ -502,7 +439,7 @@
       "market": "otc",
       "ex_date": "2026-12-16",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 1.1,
       "stock_dividend_ratio": null
     },
     {
@@ -520,7 +457,7 @@
       "market": "otc",
       "ex_date": "2026-12-16",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.114,
       "stock_dividend_ratio": null
     },
     {
@@ -529,7 +466,7 @@
       "market": "otc",
       "ex_date": "2026-12-16",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.345,
       "stock_dividend_ratio": null
     },
     {
@@ -538,7 +475,7 @@
       "market": "otc",
       "ex_date": "2026-12-16",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.072,
       "stock_dividend_ratio": null
     },
     {
@@ -547,7 +484,7 @@
       "market": "otc",
       "ex_date": "2026-12-16",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.045,
       "stock_dividend_ratio": null
     },
     {
@@ -556,7 +493,7 @@
       "market": "otc",
       "ex_date": "2026-12-16",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.061,
       "stock_dividend_ratio": null
     },
     {
@@ -565,7 +502,7 @@
       "market": "otc",
       "ex_date": "2026-12-16",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.151,
       "stock_dividend_ratio": null
     },
     {
@@ -574,7 +511,7 @@
       "market": "otc",
       "ex_date": "2026-12-16",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.1,
       "stock_dividend_ratio": null
     },
     {
@@ -583,7 +520,7 @@
       "market": "tse",
       "ex_date": "2026-12-17",
       "type": "息",
-      "cash_dividend": null,
+      "cash_dividend": 0.39,
       "stock_dividend_ratio": null
     },
     {
@@ -592,7 +529,7 @@
       "market": "tse",
       "ex_date": "2026-12-17",
       "type": "息",
-      "cash_dividend": null,
+      "cash_dividend": 0.2,
       "stock_dividend_ratio": null
     },
     {
@@ -601,7 +538,7 @@
       "market": "tse",
       "ex_date": "2026-12-17",
       "type": "息",
-      "cash_dividend": null,
+      "cash_dividend": 0.195,
       "stock_dividend_ratio": null
     },
     {
@@ -610,7 +547,7 @@
       "market": "tse",
       "ex_date": "2026-12-17",
       "type": "息",
-      "cash_dividend": null,
+      "cash_dividend": 0.38,
       "stock_dividend_ratio": null
     },
     {
@@ -682,7 +619,7 @@
       "market": "tse",
       "ex_date": "2026-12-18",
       "type": "息",
-      "cash_dividend": null,
+      "cash_dividend": 2.706,
       "stock_dividend_ratio": null
     },
     {
@@ -1001,6 +938,15 @@
       "stock_dividend_ratio": null
     },
     {
+      "code": "00406A",
+      "name": "主動中信台灣收益",
+      "market": "tse",
+      "ex_date": "2027-01-04",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
       "code": "5483",
       "name": "中美晶",
       "market": "otc",
@@ -1021,30 +967,75 @@
   ],
   "recent": [
     {
+      "code": "00936",
+      "name": "台新永續高息中小",
+      "market": "tse",
+      "ex_date": "2026-12-15",
+      "type": "息",
+      "cash_dividend": 0.12,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00962",
+      "name": "台新AI優息動能",
+      "market": "tse",
+      "ex_date": "2026-12-15",
+      "type": "息",
+      "cash_dividend": 0.02,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00942B",
+      "name": "台新美A公司債20+",
+      "market": "otc",
+      "ex_date": "2026-12-15",
+      "type": "除息",
+      "cash_dividend": 0.062,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00970B",
+      "name": "台新BBB投等債20+",
+      "market": "otc",
+      "ex_date": "2026-12-15",
+      "type": "除息",
+      "cash_dividend": 0.05,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00980B",
+      "name": "台新特選IG債10+",
+      "market": "otc",
+      "ex_date": "2026-12-15",
+      "type": "除息",
+      "cash_dividend": 0.047,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00989B",
+      "name": "台新美國非投等債",
+      "market": "otc",
+      "ex_date": "2026-12-15",
+      "type": "除息",
+      "cash_dividend": 0.066,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "8299",
+      "name": "群聯",
+      "market": "otc",
+      "ex_date": "2026-12-15",
+      "type": "除息",
+      "cash_dividend": 60.47193016,
+      "stock_dividend_ratio": null
+    },
+    {
       "code": "00401A",
       "name": "主動摩根台灣鑫收",
       "market": "tse",
       "ex_date": "2026-12-14",
       "type": "息",
       "cash_dividend": 0.133,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "2236",
-      "name": "百達-KY",
-      "market": "tse",
-      "ex_date": "2026-12-11",
-      "type": "權息",
-      "cash_dividend": 0.386678,
-      "stock_dividend_ratio": 0.02416742
-    },
-    {
-      "code": "6994",
-      "name": "富威電力",
-      "market": "tse",
-      "ex_date": "2026-12-11",
-      "type": "息",
-      "cash_dividend": 0.6067,
       "stock_dividend_ratio": null
     },
     {
