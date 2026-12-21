@@ -1,42 +1,6 @@
 {
-  "generated_at": "2026-12-18",
+  "generated_at": "2026-12-21",
   "upcoming": [
-    {
-      "code": "00728",
-      "name": "第一金工業30",
-      "market": "tse",
-      "ex_date": "2026-12-18",
-      "type": "息",
-      "cash_dividend": 2.706,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00918",
-      "name": "大華優利高填息30",
-      "market": "tse",
-      "ex_date": "2026-12-18",
-      "type": "息",
-      "cash_dividend": 1.55,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00981B",
-      "name": "第一金優選非投債",
-      "market": "otc",
-      "ex_date": "2026-12-18",
-      "type": "除息",
-      "cash_dividend": 0.064,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "5278",
-      "name": "尚凡*",
-      "market": "otc",
-      "ex_date": "2026-12-18",
-      "type": "除息",
-      "cash_dividend": 0.30810707,
-      "stock_dividend_ratio": null
-    },
     {
       "code": "00713",
       "name": "元大台灣高息低波",
@@ -416,6 +380,15 @@
       "stock_dividend_ratio": null
     },
     {
+      "code": "2454",
+      "name": "聯發科",
+      "market": "tse",
+      "ex_date": "2027-01-05",
+      "type": "息",
+      "cash_dividend": 24.5,
+      "stock_dividend_ratio": null
+    },
+    {
       "code": "3026",
       "name": "禾伸堂",
       "market": "tse",
@@ -471,6 +444,42 @@
     }
   ],
   "recent": [
+    {
+      "code": "00728",
+      "name": "第一金工業30",
+      "market": "tse",
+      "ex_date": "2026-12-18",
+      "type": "息",
+      "cash_dividend": 2.706,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00918",
+      "name": "大華優利高填息30",
+      "market": "tse",
+      "ex_date": "2026-12-18",
+      "type": "息",
+      "cash_dividend": 1.55,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00981B",
+      "name": "第一金優選非投債",
+      "market": "otc",
+      "ex_date": "2026-12-18",
+      "type": "除息",
+      "cash_dividend": 0.064,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "5278",
+      "name": "尚凡*",
+      "market": "otc",
+      "ex_date": "2026-12-18",
+      "type": "除息",
+      "cash_dividend": 0.30810707,
+      "stock_dividend_ratio": null
+    },
     {
       "code": "00710B",
       "name": "復華彭博非投等債",
@@ -1126,42 +1135,6 @@
       "ex_date": "2026-12-15",
       "type": "除息",
       "cash_dividend": 60.47193016,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "6725",
-      "name": "矽科宏晟",
-      "market": "otc",
-      "ex_date": "2026-12-11",
-      "type": "除權",
-      "cash_dividend": null,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "6596",
-      "name": "寬宏藝術",
-      "market": "otc",
-      "ex_date": "2026-12-10",
-      "type": "除權",
-      "cash_dividend": null,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "7715",
-      "name": "裕山",
-      "market": "otc",
-      "ex_date": "2026-12-10",
-      "type": "除權",
-      "cash_dividend": null,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "8942",
-      "name": "森鉅",
-      "market": "otc",
-      "ex_date": "2026-12-10",
-      "type": "除息",
-      "cash_dividend": 1.0,
       "stock_dividend_ratio": null
     }
   ]
