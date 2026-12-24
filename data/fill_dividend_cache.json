@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-24",
   "stocks": {
     "1432": {
       "name": "大魯閣",
-      "computed_at": "2026-12-21",
+      "computed_at": "2026-12-24",
       "events": [
         {
           "exDate": "2026-06-23",
@@ -25,7 +25,7 @@
     },
     "1436": {
       "name": "華友聯",
-      "computed_at": "2026-12-21",
+      "computed_at": "2026-12-24",
       "events": [
         {
           "exDate": "2026-07-23",
@@ -779,7 +779,7 @@
     },
     "3040": {
       "name": "遠見",
-      "computed_at": "2026-12-21",
+      "computed_at": "2026-12-24",
       "events": [
         {
           "exDate": "2026-12-17",
@@ -1383,7 +1383,7 @@
     },
     "5522": {
       "name": "遠雄",
-      "computed_at": "2026-12-21",
+      "computed_at": "2026-12-24",
       "events": [
         {
           "exDate": "2026-10-29",
@@ -1392,7 +1392,7 @@
           "status": "filled",
           "fillDate": "2026-12-18",
           "fillDays": 50,
-          "maintainDays": 2,
+          "maintainDays": 5,
           "maintainCapped": null
         },
         {
