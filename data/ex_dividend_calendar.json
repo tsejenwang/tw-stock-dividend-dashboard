@@ -1,15 +1,6 @@
 {
-  "generated_at": "2026-12-24",
+  "generated_at": "2026-12-25",
   "upcoming": [
-    {
-      "code": "6231",
-      "name": "系微",
-      "market": "otc",
-      "ex_date": "2026-12-24",
-      "type": "除權",
-      "cash_dividend": null,
-      "stock_dividend_ratio": null
-    },
     {
       "code": "6629",
       "name": "泰金-KY",
@@ -300,6 +291,15 @@
     }
   ],
   "recent": [
+    {
+      "code": "6231",
+      "name": "系微",
+      "market": "otc",
+      "ex_date": "2026-12-24",
+      "type": "除權",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
     {
       "code": "00907",
       "name": "永豐優息存股",

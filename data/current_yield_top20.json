@@ -3,23 +3,12 @@
     "code": "2442",
     "name": "新美齊",
     "market": "tse",
-    "yield": 24.68,
-    "pe_ratio": 2.37,
+    "yield": 24.46,
+    "pe_ratio": 2.39,
     "pb_ratio": 0.56,
     "cash_dividend": 2.7395,
-    "close": 11.1,
-    "date": "2026-12-23"
-  },
-  {
-    "code": "3040",
-    "name": "遠見",
-    "market": "tse",
-    "yield": 23.81,
-    "pe_ratio": null,
-    "pb_ratio": 0.66,
-    "cash_dividend": 3.5001,
-    "close": 14.7,
-    "date": "2026-12-23"
+    "close": 11.2,
+    "date": "2026-12-24"
   },
   {
     "code": "4303",
@@ -33,15 +22,26 @@
     "date": "2026-12-24"
   },
   {
+    "code": "3040",
+    "name": "遠見",
+    "market": "tse",
+    "yield": 22.58,
+    "pe_ratio": null,
+    "pb_ratio": 0.7,
+    "cash_dividend": 3.4999,
+    "close": 15.5,
+    "date": "2026-12-24"
+  },
+  {
     "code": "5519",
     "name": "隆大",
     "market": "tse",
-    "yield": 20.43,
-    "pe_ratio": 12.83,
-    "pb_ratio": 0.75,
-    "cash_dividend": 3.8,
-    "close": 18.6,
-    "date": "2026-12-23"
+    "yield": 20.16,
+    "pe_ratio": 13.0,
+    "pb_ratio": 0.76,
+    "cash_dividend": 3.8002,
+    "close": 18.85,
+    "date": "2026-12-24"
   },
   {
     "code": "6596",
@@ -58,12 +58,12 @@
     "code": "5225",
     "name": "東科-KY",
     "market": "tse",
-    "yield": 19.43,
-    "pe_ratio": 11.85,
-    "pb_ratio": 0.91,
-    "cash_dividend": 7.2085,
-    "close": 37.1,
-    "date": "2026-12-23"
+    "yield": 18.87,
+    "pe_ratio": 12.2,
+    "pb_ratio": 0.93,
+    "cash_dividend": 7.2083,
+    "close": 38.2,
+    "date": "2026-12-24"
   },
   {
     "code": "2718",
@@ -80,12 +80,12 @@
     "code": "2528",
     "name": "皇普",
     "market": "tse",
-    "yield": 17.44,
-    "pe_ratio": 9.01,
-    "pb_ratio": 0.94,
+    "yield": 17.19,
+    "pe_ratio": 9.14,
+    "pb_ratio": 0.95,
     "cash_dividend": 2.9997,
-    "close": 17.2,
-    "date": "2026-12-23"
+    "close": 17.45,
+    "date": "2026-12-24"
   },
   {
     "code": "6186",
@@ -102,45 +102,34 @@
     "code": "2387",
     "name": "精元",
     "market": "tse",
-    "yield": 15.84,
-    "pe_ratio": 15.03,
-    "pb_ratio": 0.46,
-    "cash_dividend": 3.9996,
-    "close": 25.25,
-    "date": "2026-12-23"
+    "yield": 15.56,
+    "pe_ratio": 15.3,
+    "pb_ratio": 0.47,
+    "cash_dividend": 3.9989,
+    "close": 25.7,
+    "date": "2026-12-24"
   },
   {
     "code": "1436",
     "name": "華友聯",
     "market": "tse",
-    "yield": 15.3,
-    "pe_ratio": 3300.0,
-    "pb_ratio": 1.14,
-    "cash_dividend": 5.049,
-    "close": 33.0,
-    "date": "2026-12-23"
+    "yield": 15.14,
+    "pe_ratio": 3335.0,
+    "pb_ratio": 1.15,
+    "cash_dividend": 5.0492,
+    "close": 33.35,
+    "date": "2026-12-24"
   },
   {
-    "code": "1432",
-    "name": "大魯閣",
+    "code": "6591",
+    "name": "動力-KY",
     "market": "tse",
-    "yield": 14.55,
-    "pe_ratio": 2.82,
-    "pb_ratio": 1.14,
-    "cash_dividend": 2.0006,
-    "close": 13.75,
-    "date": "2026-12-23"
-  },
-  {
-    "code": "6165",
-    "name": "浪凡",
-    "market": "tse",
-    "yield": 14.49,
-    "pe_ratio": 8.41,
-    "pb_ratio": 1.84,
-    "cash_dividend": 4.9991,
-    "close": 34.5,
-    "date": "2026-12-23"
+    "yield": 14.47,
+    "pe_ratio": 38.4,
+    "pb_ratio": 0.53,
+    "cash_dividend": 4.001,
+    "close": 27.65,
+    "date": "2026-12-24"
   },
   {
     "code": "5213",
@@ -154,15 +143,15 @@
     "date": "2026-12-24"
   },
   {
-    "code": "6591",
-    "name": "動力-KY",
+    "code": "6165",
+    "name": "浪凡",
     "market": "tse",
-    "yield": 14.39,
-    "pe_ratio": 38.61,
-    "pb_ratio": 0.53,
-    "cash_dividend": 4.0004,
-    "close": 27.8,
-    "date": "2026-12-23"
+    "yield": 14.29,
+    "pe_ratio": 8.54,
+    "pb_ratio": 1.86,
+    "cash_dividend": 5.0015,
+    "close": 35.0,
+    "date": "2026-12-24"
   },
   {
     "code": "3188",
@@ -173,6 +162,17 @@
     "pb_ratio": 1.21,
     "cash_dividend": 3.19551547,
     "close": 22.6,
+    "date": "2026-12-24"
+  },
+  {
+    "code": "1432",
+    "name": "大魯閣",
+    "market": "tse",
+    "yield": 14.08,
+    "pe_ratio": 2.92,
+    "pb_ratio": 1.18,
+    "cash_dividend": 1.9994,
+    "close": 14.2,
     "date": "2026-12-24"
   },
   {
@@ -190,12 +190,23 @@
     "code": "4137",
     "name": "麗豐-KY",
     "market": "tse",
-    "yield": 13.68,
-    "pe_ratio": 9.68,
-    "pb_ratio": 1.15,
-    "cash_dividend": 10.0001,
-    "close": 73.1,
-    "date": "2026-12-23"
+    "yield": 13.61,
+    "pe_ratio": 9.74,
+    "pb_ratio": 1.16,
+    "cash_dividend": 10.0033,
+    "close": 73.5,
+    "date": "2026-12-24"
+  },
+  {
+    "code": "2530",
+    "name": "華建",
+    "market": "tse",
+    "yield": 13.24,
+    "pe_ratio": null,
+    "pb_ratio": 1.54,
+    "cash_dividend": 2.3104,
+    "close": 17.45,
+    "date": "2026-12-24"
   },
   {
     "code": "4523",
@@ -207,16 +218,5 @@
     "cash_dividend": 2.64194037,
     "close": 20.1,
     "date": "2026-12-24"
-  },
-  {
-    "code": "2530",
-    "name": "華建",
-    "market": "tse",
-    "yield": 13.13,
-    "pe_ratio": null,
-    "pb_ratio": 1.55,
-    "cash_dividend": 2.3109,
-    "close": 17.6,
-    "date": "2026-12-23"
   }
 ]
