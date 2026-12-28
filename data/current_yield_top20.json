@@ -14,12 +14,12 @@
     "code": "4303",
     "name": "信立",
     "market": "otc",
-    "yield": 22.99,
-    "pe_ratio": 17.83,
-    "pb_ratio": 0.83,
+    "yield": 23.2,
+    "pe_ratio": 17.66,
+    "pb_ratio": 0.82,
     "cash_dividend": 5.00000002,
-    "close": 21.75,
-    "date": "2026-12-24"
+    "close": 21.55,
+    "date": "2026-12-28"
   },
   {
     "code": "3040",
@@ -52,7 +52,7 @@
     "pb_ratio": 2.69,
     "cash_dividend": 18.7,
     "close": 94.0,
-    "date": "2026-12-24"
+    "date": "2026-12-28"
   },
   {
     "code": "5225",
@@ -69,12 +69,12 @@
     "code": "2718",
     "name": "全心投控",
     "market": "otc",
-    "yield": 17.8,
-    "pe_ratio": 6.91,
-    "pb_ratio": 0.44,
+    "yield": 18.14,
+    "pe_ratio": 6.78,
+    "pb_ratio": 0.43,
     "cash_dividend": 5.57001412,
-    "close": 31.3,
-    "date": "2026-12-24"
+    "close": 30.7,
+    "date": "2026-12-28"
   },
   {
     "code": "2528",
@@ -96,7 +96,7 @@
     "pb_ratio": 1.27,
     "cash_dividend": 5.00793304,
     "close": 30.65,
-    "date": "2026-12-24"
+    "date": "2026-12-28"
   },
   {
     "code": "2387",
@@ -121,6 +121,17 @@
     "date": "2026-12-24"
   },
   {
+    "code": "5213",
+    "name": "亞昕",
+    "market": "otc",
+    "yield": 14.58,
+    "pe_ratio": 12.47,
+    "pb_ratio": 0.96,
+    "cash_dividend": 2.8,
+    "close": 19.2,
+    "date": "2026-12-28"
+  },
+  {
     "code": "6591",
     "name": "動力-KY",
     "market": "tse",
@@ -129,17 +140,6 @@
     "pb_ratio": 0.53,
     "cash_dividend": 4.001,
     "close": 27.65,
-    "date": "2026-12-24"
-  },
-  {
-    "code": "5213",
-    "name": "亞昕",
-    "market": "otc",
-    "yield": 14.4,
-    "pe_ratio": 12.63,
-    "pb_ratio": 0.97,
-    "cash_dividend": 2.8,
-    "close": 19.45,
     "date": "2026-12-24"
   },
   {
@@ -157,12 +157,12 @@
     "code": "3188",
     "name": "鑫龍騰",
     "market": "otc",
-    "yield": 14.14,
+    "yield": 14.11,
     "pe_ratio": 4.19,
     "pb_ratio": 1.21,
     "cash_dividend": 3.19551547,
-    "close": 22.6,
-    "date": "2026-12-24"
+    "close": 22.65,
+    "date": "2026-12-28"
   },
   {
     "code": "1432",
@@ -183,8 +183,8 @@
     "pe_ratio": 11.21,
     "pb_ratio": 1.01,
     "cash_dividend": 3.0,
-    "close": 21.3,
-    "date": "2026-12-24"
+    "close": null,
+    "date": "2026-12-28"
   },
   {
     "code": "4137",
@@ -209,14 +209,14 @@
     "date": "2026-12-24"
   },
   {
-    "code": "4523",
-    "name": "永彰",
+    "code": "3489",
+    "name": "森寶",
     "market": "otc",
-    "yield": 13.14,
-    "pe_ratio": null,
-    "pb_ratio": 0.73,
-    "cash_dividend": 2.64194037,
-    "close": 20.1,
-    "date": "2026-12-24"
+    "yield": 13.22,
+    "pe_ratio": 283.75,
+    "pb_ratio": 2.19,
+    "cash_dividend": 3.0,
+    "close": 22.7,
+    "date": "2026-12-28"
   }
 ]
