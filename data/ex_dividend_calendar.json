@@ -1,60 +1,6 @@
 {
-  "generated_at": "2026-12-29",
+  "generated_at": "2026-12-31",
   "upcoming": [
-    {
-      "code": "4556",
-      "name": "旭然",
-      "market": "otc",
-      "ex_date": "2026-12-29",
-      "type": "除權",
-      "cash_dividend": null,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "6488",
-      "name": "環球晶",
-      "market": "otc",
-      "ex_date": "2026-12-29",
-      "type": "除息",
-      "cash_dividend": 6.0,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "1707",
-      "name": "葡萄王",
-      "market": "tse",
-      "ex_date": "2026-12-30",
-      "type": "息",
-      "cash_dividend": 1.9,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "2247",
-      "name": "汎德永業",
-      "market": "tse",
-      "ex_date": "2026-12-30",
-      "type": "息",
-      "cash_dividend": 5.0,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "6831",
-      "name": "邁科",
-      "market": "tse",
-      "ex_date": "2026-12-30",
-      "type": "權",
-      "cash_dividend": null,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "7631",
-      "name": "聚賢研發-創",
-      "market": "tse",
-      "ex_date": "2026-12-30",
-      "type": "息",
-      "cash_dividend": 1.986552,
-      "stock_dividend_ratio": null
-    },
     {
       "code": "6885",
       "name": "全福生技",
@@ -79,7 +25,7 @@
       "market": "tse",
       "ex_date": "2027-01-04",
       "type": "息",
-      "cash_dividend": null,
+      "cash_dividend": 0.138,
       "stock_dividend_ratio": null
     },
     {
@@ -88,7 +34,7 @@
       "market": "tse",
       "ex_date": "2027-01-04",
       "type": "息",
-      "cash_dividend": null,
+      "cash_dividend": 0.15,
       "stock_dividend_ratio": null
     },
     {
@@ -97,7 +43,7 @@
       "market": "tse",
       "ex_date": "2027-01-04",
       "type": "息",
-      "cash_dividend": null,
+      "cash_dividend": 0.085,
       "stock_dividend_ratio": null
     },
     {
@@ -106,7 +52,7 @@
       "market": "otc",
       "ex_date": "2027-01-04",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.065,
       "stock_dividend_ratio": null
     },
     {
@@ -115,7 +61,7 @@
       "market": "otc",
       "ex_date": "2027-01-04",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.048,
       "stock_dividend_ratio": null
     },
     {
@@ -124,7 +70,7 @@
       "market": "otc",
       "ex_date": "2027-01-04",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.068,
       "stock_dividend_ratio": null
     },
     {
@@ -133,7 +79,7 @@
       "market": "otc",
       "ex_date": "2027-01-04",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.066,
       "stock_dividend_ratio": null
     },
     {
@@ -142,7 +88,7 @@
       "market": "otc",
       "ex_date": "2027-01-04",
       "type": "除息",
-      "cash_dividend": null,
+      "cash_dividend": 0.083,
       "stock_dividend_ratio": null
     },
     {
@@ -263,6 +209,15 @@
       "stock_dividend_ratio": null
     },
     {
+      "code": "6931",
+      "name": "青松健康",
+      "market": "tse",
+      "ex_date": "2027-01-18",
+      "type": "息",
+      "cash_dividend": 0.12,
+      "stock_dividend_ratio": null
+    },
+    {
       "code": "2025",
       "name": "千興",
       "market": "tse",
@@ -273,6 +228,60 @@
     }
   ],
   "recent": [
+    {
+      "code": "1707",
+      "name": "葡萄王",
+      "market": "tse",
+      "ex_date": "2026-12-30",
+      "type": "息",
+      "cash_dividend": 1.9,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "2247",
+      "name": "汎德永業",
+      "market": "tse",
+      "ex_date": "2026-12-30",
+      "type": "息",
+      "cash_dividend": 5.0,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "6831",
+      "name": "邁科",
+      "market": "tse",
+      "ex_date": "2026-12-30",
+      "type": "權",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "7631",
+      "name": "聚賢研發-創",
+      "market": "tse",
+      "ex_date": "2026-12-30",
+      "type": "息",
+      "cash_dividend": 1.986552,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "4556",
+      "name": "旭然",
+      "market": "otc",
+      "ex_date": "2026-12-29",
+      "type": "除權",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "6488",
+      "name": "環球晶",
+      "market": "otc",
+      "ex_date": "2026-12-29",
+      "type": "除息",
+      "cash_dividend": 6.0,
+      "stock_dividend_ratio": null
+    },
     {
       "code": "6629",
       "name": "泰金-KY",
@@ -361,51 +370,6 @@
       "ex_date": "2026-12-23",
       "type": "除息",
       "cash_dividend": 1.0,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00697B",
-      "name": "元大美債7-10",
-      "market": "otc",
-      "ex_date": "2026-12-21",
-      "type": "除息",
-      "cash_dividend": 0.33,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00751B",
-      "name": "元大AAA至A公司債",
-      "market": "otc",
-      "ex_date": "2026-12-21",
-      "type": "除息",
-      "cash_dividend": 0.43,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00787B",
-      "name": "元大10年IG醫療債",
-      "market": "otc",
-      "ex_date": "2026-12-21",
-      "type": "除息",
-      "cash_dividend": 0.41,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00967B",
-      "name": "元大優息美債",
-      "market": "otc",
-      "ex_date": "2026-12-21",
-      "type": "除息",
-      "cash_dividend": 0.033,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "00968B",
-      "name": "元大優息投等債",
-      "market": "otc",
-      "ex_date": "2026-12-21",
-      "type": "除息",
-      "cash_dividend": 0.043,
       "stock_dividend_ratio": null
     }
   ]
