@@ -8,18 +8,18 @@
     "pb_ratio": 0.55,
     "cash_dividend": 2.7404,
     "close": 11.05,
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   },
   {
     "code": "3040",
     "name": "遠見",
     "market": "tse",
-    "yield": 23.57,
+    "yield": 23.26,
     "pe_ratio": null,
-    "pb_ratio": 0.67,
-    "cash_dividend": 3.5001,
-    "close": 14.85,
-    "date": "2026-12-30"
+    "pb_ratio": 0.68,
+    "cash_dividend": 3.5006,
+    "close": 15.05,
+    "date": "2026-12-31"
   },
   {
     "code": "4303",
@@ -36,12 +36,12 @@
     "code": "5519",
     "name": "隆大",
     "market": "tse",
-    "yield": 19.84,
-    "pe_ratio": 13.21,
-    "pb_ratio": 0.78,
-    "cash_dividend": 3.7994,
-    "close": 19.15,
-    "date": "2026-12-30"
+    "yield": 20.32,
+    "pe_ratio": 12.9,
+    "pb_ratio": 0.76,
+    "cash_dividend": 3.7998,
+    "close": 18.7,
+    "date": "2026-12-31"
   },
   {
     "code": "6596",
@@ -63,7 +63,7 @@
     "pb_ratio": 0.92,
     "cash_dividend": 7.2085,
     "close": 37.8,
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   },
   {
     "code": "2718",
@@ -80,12 +80,12 @@
     "code": "2528",
     "name": "皇普",
     "market": "tse",
-    "yield": 17.34,
-    "pe_ratio": 9.06,
-    "pb_ratio": 0.94,
-    "cash_dividend": 2.9998,
-    "close": 17.3,
-    "date": "2026-12-30"
+    "yield": 17.54,
+    "pe_ratio": 8.95,
+    "pb_ratio": 0.93,
+    "cash_dividend": 2.9993,
+    "close": 17.1,
+    "date": "2026-12-31"
   },
   {
     "code": "6186",
@@ -102,34 +102,23 @@
     "code": "2387",
     "name": "精元",
     "market": "tse",
-    "yield": 15.72,
-    "pe_ratio": 15.15,
+    "yield": 15.59,
+    "pe_ratio": 15.27,
     "pb_ratio": 0.47,
-    "cash_dividend": 4.0007,
-    "close": 25.45,
-    "date": "2026-12-30"
-  },
-  {
-    "code": "1436",
-    "name": "華友聯",
-    "market": "tse",
-    "yield": 14.85,
-    "pe_ratio": 3400.0,
-    "pb_ratio": 1.18,
-    "cash_dividend": 5.049,
-    "close": 34.0,
-    "date": "2026-12-30"
+    "cash_dividend": 3.9988,
+    "close": 25.65,
+    "date": "2026-12-31"
   },
   {
     "code": "6165",
     "name": "浪凡",
     "market": "tse",
-    "yield": 14.73,
-    "pe_ratio": 8.28,
-    "pb_ratio": 1.81,
-    "cash_dividend": 5.0008,
-    "close": 33.95,
-    "date": "2026-12-30"
+    "yield": 14.77,
+    "pe_ratio": 8.26,
+    "pb_ratio": 1.8,
+    "cash_dividend": 4.9996,
+    "close": 33.85,
+    "date": "2026-12-31"
   },
   {
     "code": "5213",
@@ -143,15 +132,15 @@
     "date": "2026-12-31"
   },
   {
-    "code": "6591",
-    "name": "動力-KY",
+    "code": "1436",
+    "name": "華友聯",
     "market": "tse",
-    "yield": 14.44,
-    "pe_ratio": 38.47,
-    "pb_ratio": 0.53,
-    "cash_dividend": 3.9999,
-    "close": 27.7,
-    "date": "2026-12-30"
+    "yield": 14.31,
+    "pe_ratio": 3530.0,
+    "pb_ratio": 1.22,
+    "cash_dividend": 5.0514,
+    "close": 35.3,
+    "date": "2026-12-31"
   },
   {
     "code": "3188",
@@ -165,6 +154,17 @@
     "date": "2026-12-31"
   },
   {
+    "code": "6591",
+    "name": "動力-KY",
+    "market": "tse",
+    "yield": 14.08,
+    "pe_ratio": 39.44,
+    "pb_ratio": 0.55,
+    "cash_dividend": 3.9987,
+    "close": 28.4,
+    "date": "2026-12-31"
+  },
+  {
     "code": "1432",
     "name": "大魯閣",
     "market": "tse",
@@ -173,7 +173,7 @@
     "pb_ratio": 1.19,
     "cash_dividend": 2.0006,
     "close": 14.3,
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   },
   {
     "code": "6294",
@@ -190,23 +190,23 @@
     "code": "4137",
     "name": "麗豐-KY",
     "market": "tse",
-    "yield": 13.59,
-    "pe_ratio": 9.75,
-    "pb_ratio": 1.16,
-    "cash_dividend": 10.0022,
-    "close": 73.6,
-    "date": "2026-12-30"
+    "yield": 13.7,
+    "pe_ratio": 9.67,
+    "pb_ratio": 1.15,
+    "cash_dividend": 10.001,
+    "close": 73.0,
+    "date": "2026-12-31"
   },
   {
     "code": "2530",
     "name": "華建",
     "market": "tse",
-    "yield": 13.51,
+    "yield": 13.55,
     "pe_ratio": null,
-    "pb_ratio": 1.51,
-    "cash_dividend": 2.3102,
-    "close": 17.1,
-    "date": "2026-12-30"
+    "pb_ratio": 1.5,
+    "cash_dividend": 2.3103,
+    "close": 17.05,
+    "date": "2026-12-31"
   },
   {
     "code": "3489",

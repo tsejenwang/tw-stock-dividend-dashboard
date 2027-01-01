@@ -1,24 +1,6 @@
 {
-  "generated_at": "2026-12-31",
+  "generated_at": "2027-01-01",
   "upcoming": [
-    {
-      "code": "6885",
-      "name": "全福生技",
-      "market": "tse",
-      "ex_date": "2026-12-31",
-      "type": "權",
-      "cash_dividend": null,
-      "stock_dividend_ratio": null
-    },
-    {
-      "code": "6763",
-      "name": "綠界科技*",
-      "market": "otc",
-      "ex_date": "2026-12-31",
-      "type": "除息",
-      "cash_dividend": 0.8,
-      "stock_dividend_ratio": null
-    },
     {
       "code": "00406A",
       "name": "主動中信台灣收益",
@@ -209,12 +191,39 @@
       "stock_dividend_ratio": null
     },
     {
+      "code": "00401A",
+      "name": "主動摩根台灣鑫收",
+      "market": "tse",
+      "ex_date": "2027-01-15",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
       "code": "6931",
       "name": "青松健康",
       "market": "tse",
       "ex_date": "2027-01-18",
       "type": "息",
       "cash_dividend": 0.12,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00927",
+      "name": "群益半導體收益",
+      "market": "tse",
+      "ex_date": "2027-01-19",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "00944",
+      "name": "野村趨勢動能高息",
+      "market": "tse",
+      "ex_date": "2027-01-19",
+      "type": "息",
+      "cash_dividend": null,
       "stock_dividend_ratio": null
     },
     {
@@ -225,9 +234,36 @@
       "type": "權",
       "cash_dividend": null,
       "stock_dividend_ratio": null
+    },
+    {
+      "code": "0056",
+      "name": "元大高股息",
+      "market": "tse",
+      "ex_date": "2027-01-22",
+      "type": "息",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
     }
   ],
   "recent": [
+    {
+      "code": "6885",
+      "name": "全福生技",
+      "market": "tse",
+      "ex_date": "2026-12-31",
+      "type": "權",
+      "cash_dividend": null,
+      "stock_dividend_ratio": null
+    },
+    {
+      "code": "6763",
+      "name": "綠界科技*",
+      "market": "otc",
+      "ex_date": "2026-12-31",
+      "type": "除息",
+      "cash_dividend": 0.8,
+      "stock_dividend_ratio": null
+    },
     {
       "code": "1707",
       "name": "葡萄王",
